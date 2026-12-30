@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="vellum">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nahom Ketsela</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="Med student at St. Paul's. Building tools, playing chess, drinking coffee."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nahom Ketsela" />
+    <meta
+      property="og:description"
+      content="Med student at St. Paul's. Building tools, playing chess, drinking coffee."
+    />
+    <meta property="og:image" content="/images/nahom-portrait.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nahom Ketsela" />
+    <meta
+      name="twitter:description"
+      content="Med student at St. Paul's. Building tools, playing chess, drinking coffee."
+    />
+    <meta name="twitter:image" content="/images/nahom-portrait.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400;1,8..60,500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nk-theme');
+          if (saved === 'vespers' || saved === 'vellum') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
